@@ -1,0 +1,139 @@
+.rating-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1B3C53 0%, #234C6A 100%);
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rating-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(27, 60, 83, 0.3);
+  width: 100%;
+  max-width: 500px;
+}
+
+.rating-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.rating-header h2 {
+  color: #1B3C53;
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.star-icon {
+  color: #ffd700;
+}
+
+.rating-section {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.rating-section label {
+  display: block;
+  color: #234C6A;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.stars-container {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.star {
+  font-size: 2rem;
+  color: #ddd;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.star:hover,
+.star.active {
+  color: #ffd700;
+}
+
+.feedback-section {
+  margin-bottom: 2rem;
+}
+
+.feedback-section label {
+  display: block;
+  color: #234C6A;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.feedback-section textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #D2C1B6;
+  border-radius: 8px;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 100px;
+  box-sizing: border-box;
+}
+
+.feedback-section textarea:focus {
+  outline: none;
+  border-color: #456882;
+}
+
+.submit-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #456882 0%, #234C6A 100%);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #234C6A 0%, #1B3C53 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(27, 60, 83, 0.3);
+}
+
+.submit-btn:disabled {
+  background: #D2C1B6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@media (max-width: 768px) {
+  .rating-container {
+    padding: 1rem;
+  }
+  
+  .rating-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .rating-header h2 {
+    font-size: 1.3rem;
+  }
+  
+  .star {
+    font-size: 1.5rem;
+  }
+}

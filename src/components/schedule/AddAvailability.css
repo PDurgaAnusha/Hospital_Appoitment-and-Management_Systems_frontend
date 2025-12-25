@@ -1,0 +1,139 @@
+/* Form container */
+.availability-form {
+  max-width: 500px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border: 1px solid #e0e0e0;
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #007bff;
+  text-transform: capitalize;
+}
+
+/* Form row layout */
+.form-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.form-row label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333333;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+/* Input and select styling */
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #374151;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.form-row input:focus,
+.form-row select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.form-row input:hover,
+.form-row select:hover {
+  border-color: #9ca3af;
+}
+
+/* Dropdown styling */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+  list-style: none;
+  margin: 2px 0 0 0;
+  padding: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+}
+
+.dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #374151;
+  border-bottom: 1px solid #f3f4f6;
+  transition: background-color 0.15s ease;
+}
+
+.dropdown li:hover {
+  background-color: #f8f9fa;
+}
+
+.dropdown li:last-child {
+  border-bottom: none;
+}
+
+/* Submit button */
+.submit-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.submit-row button {
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  text-transform: capitalize;
+}
+
+.submit-row button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .availability-form {
+    margin: 20px;
+    padding: 25px 20px;
+  }
+
+  .form-title {
+    font-size: 22px;
+  }
+
+  .submit-row button {
+    width: 100%;
+  }
+}

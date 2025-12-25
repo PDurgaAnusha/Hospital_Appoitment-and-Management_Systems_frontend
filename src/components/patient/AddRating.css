@@ -1,0 +1,90 @@
+.add-rating-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.add-rating-container h2 {
+  text-align: center;
+  color: #1B3C53;
+  margin-bottom: 2rem;
+}
+
+.rating-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.rating-section {
+  text-align: center;
+}
+
+.rating-section label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #1B3C53;
+}
+
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.star {
+  font-size: 2rem;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  opacity: 0.3;
+}
+
+.star.filled {
+  opacity: 1;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+.comment-section label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #1B3C53;
+}
+
+.comment-section textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  font-family: inherit;
+  resize: vertical;
+  transition: border-color 0.3s ease;
+}
+
+.comment-section textarea:focus {
+  outline: none;
+  border-color: #234C6A;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #234C6A 0%, #456882 100%);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+}

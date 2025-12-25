@@ -1,0 +1,35 @@
+.medical-records-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.medical-records-container h2 {
+  text-align: center;
+  color: #1B3C53;
+  margin-bottom: 2rem;
+}
+
+.records-content {
+  text-align: center;
+}
+
+.records-placeholder {
+  padding: 3rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 2px dashed #dee2e6;
+}
+
+.records-placeholder h3 {
+  color: #456882;
+  margin-bottom: 1rem;
+}
+
+.records-placeholder p {
+  color: #6c757d;
+  margin: 0;
+}

@@ -1,0 +1,286 @@
+/* Container */
+.manage-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.manage-container h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1B3C53;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #234C6A;
+}
+
+/* Search row */
+.search-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.search-row input,
+.search-row select {
+  padding: 12px 15px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1B3C53;
+  min-width: 180px;
+  transition: border-color 0.2s ease;
+}
+
+.search-row input:focus,
+.search-row select:focus {
+  border-color: #456882;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(69, 104, 130, 0.2);
+}
+
+.search-row button {
+  background-color: #234C6A;
+  color: white;
+  font-weight: 600;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.search-row button:hover {
+  background-color: #1B3C53;
+  transform: translateY(-1px);
+}
+
+/* Calendar styling */
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.calendar-toggle {
+  margin: 10px 0;
+}
+
+.calendar-btn {
+  background: #234C6A;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.calendar-btn:hover {
+  background: #1B3C53;
+  transform: translateY(-1px);
+}
+
+.react-calendar {
+  max-width: 400px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+.react-calendar__tile {
+  background: #f5f5f5 !important;
+  color: #999 !important;
+}
+
+.react-calendar__tile.appointment-date {
+  background: #4caf50 !important;
+  color: white !important;
+}
+
+.selected-date {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.selected-date button {
+  background: #4caf50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Table styling */
+.center-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.center-table th {
+  background-color: #1B3C53;
+  color: white;
+  padding: 15px 12px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.center-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #1B3C53;
+}
+
+.center-table tr:nth-child(even) td {
+  background-color: #f7fafc;
+}
+
+.center-table tr:hover td {
+  background-color: #edf2f7;
+}
+
+/* Table form elements */
+.center-table input[type="time"],
+.center-table select {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background-color: #ffffff;
+  font-size: 13px;
+  width: 100%;
+  box-sizing: border-box;
+  color: #1B3C53;
+}
+
+.center-table input:focus,
+.center-table select:focus {
+  border-color: #456882;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(69, 104, 130, 0.2);
+}
+
+/* Button styling */
+.update-btn,
+.cancel-btn,
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 2px;
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+/* Action buttons container */
+.action-buttons {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.update-btn {
+  background-color: #234C6A;
+  color: white;
+}
+
+.update-btn:hover {
+  background-color: #1B3C53;
+  transform: translateY(-1px);
+}
+
+.cancel-btn {
+  background-color: #456882;
+  color: white;
+}
+
+.cancel-btn:hover {
+  background-color: #234C6A;
+  transform: translateY(-1px);
+}
+
+.edit-btn {
+  background-color: #D2C1B6;
+  color: #1B3C53;
+}
+
+.edit-btn:hover {
+  background-color: #456882;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.delete-btn {
+  background-color: #456882;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #1B3C53;
+  transform: translateY(-1px);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .manage-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-row input,
+  .search-row select,
+  .search-row button {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .center-table th,
+  .center-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .update-btn,
+  .cancel-btn,
+  .edit-btn,
+  .delete-btn {
+    padding: 4px 8px;
+    font-size: 11px;
+    margin: 1px;
+  }
+
+  .center-table input[type="time"],
+  .center-table select {
+    font-size: 11px;
+    padding: 4px 6px;
+  }
+}

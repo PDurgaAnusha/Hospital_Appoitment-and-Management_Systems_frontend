@@ -1,0 +1,130 @@
+.wellness-widget {
+  background-color: #D2C1B6;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: 40px auto;
+  color: #1B3C53;
+}
+
+.wellness-widget h2 {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+  color: #234C6A;
+}
+
+.habit-tracker h3,
+.bmi-calculator h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #1B3C53;
+}
+
+.habit-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.habit-row span {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.habit-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.yes-btn,
+.no-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.yes-btn {
+  background-color: #ccc;
+  color: #1B3C53;
+}
+
+.no-btn {
+  background-color: #ccc;
+  color: #1B3C53;
+}
+
+.yes-btn.active {
+  background-color: #28a745;
+  color: white;
+}
+
+.no-btn.active {
+  background-color: #dc3545;
+  color: white;
+}
+
+.bmi-calculator {
+  margin-top: 30px;
+}
+
+.bmi-inputs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.bmi-inputs input {
+  padding: 10px;
+  font-size: 16px;
+  width: 150px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.bmi-inputs button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #456882;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.bmi-result {
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 16px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.bmi-result.underweight {
+  background-color: #ffc107;
+  color: #1B3C53;
+}
+
+.bmi-result.healthy {
+  background-color: #28a745;
+  color: white;
+}
+
+.bmi-result.overweight {
+  background-color: #fd7e14;
+  color: white;
+}
+
+.bmi-result.obese {
+  background-color: #dc3545;
+  color: white;
+}

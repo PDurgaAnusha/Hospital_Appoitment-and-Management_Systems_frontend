@@ -1,0 +1,56 @@
+.doctor-registration {
+  padding: 80px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.doctor-registration h2 {
+  text-align: center;
+  color: var(--primary-dark);
+  margin-bottom: 30px;
+}
+
+.doctor-registration form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.doctor-registration input, .doctor-registration select {
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.doctor-registration input:focus, .doctor-registration select:focus {
+  outline: none;
+  border-color: var(--primary-medium);
+}
+
+.location-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #eee;
+  border-radius: 5px;
+  background: #f9f9f9;
+}
+
+.doctor-registration button {
+  background: var(--primary-medium);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.doctor-registration button:hover {
+  background: var(--primary-dark);
+}

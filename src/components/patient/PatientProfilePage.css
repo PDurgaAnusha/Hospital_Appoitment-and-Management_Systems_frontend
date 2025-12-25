@@ -1,0 +1,203 @@
+.profile-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1B3C53 0%, #234C6A 100%);
+  padding: 2rem;
+}
+
+.profile-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.welcome-heading {
+  color: white;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.details-section, .history-section {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(27, 60, 83, 0.3);
+}
+
+.details-section h2, .history-section h2 {
+  color: #1B3C53;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.detail-item label {
+  color: #234C6A;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.detail-item span {
+  color: #1B3C53;
+  font-size: 1.1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #D2C1B6;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+}
+
+.edit-profile-btn {
+  background: linear-gradient(135deg, #456882 0%, #234C6A 100%);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 200px;
+}
+
+.edit-profile-btn:hover {
+  background: linear-gradient(135deg, #234C6A 0%, #1B3C53 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(27, 60, 83, 0.3);
+}
+
+.appointments-table {
+  overflow-x: auto;
+}
+
+.appointments-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.appointments-table th,
+.appointments-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #D2C1B6;
+}
+
+.appointments-table th {
+  background: #1B3C53;
+  color: white;
+  font-weight: 600;
+}
+
+.appointments-table td {
+  color: #234C6A;
+}
+
+.status {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status.completed {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.booked {
+  background: rgba(27, 60, 83, 0.1);
+  color: #1B3C53;
+}
+
+.status.cancelled {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.no-appointments {
+  text-align: center;
+  color: #456882;
+  font-style: italic;
+  padding: 2rem;
+}
+
+.rate-btn {
+  background: linear-gradient(135deg, #456882 0%, #234C6A 100%);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.rate-btn:hover {
+  background: linear-gradient(135deg, #234C6A 0%, #1B3C53 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(27, 60, 83, 0.3);
+}
+
+.rated-message {
+  color: #456882;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1B3C53 0%, #234C6A 100%);
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .profile-container {
+    padding: 1rem;
+  }
+  
+  .welcome-heading {
+    font-size: 2rem;
+  }
+  
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .appointments-table {
+    font-size: 0.9rem;
+  }
+  
+  .appointments-table th,
+  .appointments-table td {
+    padding: 0.5rem;
+  }
+  
+  .rate-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

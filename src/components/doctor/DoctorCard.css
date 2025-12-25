@@ -1,0 +1,172 @@
+/* Doctor Card Specific Styles */
+.doctor-card {
+  display: flex;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(27, 60, 83, 0.1);
+  border: 1px solid rgba(27, 60, 83, 0.08);
+  overflow: visible;
+  margin-bottom: 1rem;
+  min-height: 180px;
+  height: auto;
+}
+
+.doctor-card:hover {
+  box-shadow: 0 8px 20px rgba(27, 60, 83, 0.15);
+}
+
+/* Left side - Image */
+.doctor-image-section {
+  width: 180px;
+  height: 180px;
+  flex-shrink: 0;
+}
+
+.doctor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Right side - Content */
+.doctor-content-section {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+}
+
+/* Text content area */
+.doctor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.doctor-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1B3C53;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.doctor-specialty {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #234C6A;
+  margin: 0;
+}
+
+.doctor-qualification {
+  font-size: 0.95rem;
+  color: #456882;
+  margin: 0;
+  font-style: italic;
+}
+
+.doctor-rating {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #234C6A;
+  margin: 0;
+}
+
+.doctor-rating span {
+  color: #456882;
+  font-weight: 400;
+}
+
+.doctor-gender,
+.doctor-phone {
+  font-size: 0.9rem;
+  color: #234C6A;
+  margin: 0;
+}
+
+.doctor-locations {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #D2C1B6;
+}
+
+.doctor-locations strong {
+  color: #1B3C53;
+  font-size: 0.9rem;
+}
+
+.location-detail {
+  margin-top: 0.25rem;
+  padding-left: 0.5rem;
+}
+
+.location-detail p {
+  font-size: 0.85rem;
+  color: #456882;
+  margin: 0.1rem 0;
+}
+
+/* Action button area */
+.doctor-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.book-appointment-btn {
+  background: linear-gradient(90deg, #1B3C53, #234C6A);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(27, 60, 83, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  display: block !important;
+  visibility: visible !important;
+}
+
+.book-appointment-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(27, 60, 83, 0.3);
+}
+
+.book-appointment-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .doctor-card {
+    flex-direction: column;
+    height: auto;
+    margin-bottom: 1.5rem;
+  }
+
+  .doctor-image-section {
+    width: 100%;
+    height: 200px;
+  }
+
+  .doctor-content-section {
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .doctor-actions {
+    justify-content: center;
+  }
+
+  .book-appointment-btn {
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+  }
+}

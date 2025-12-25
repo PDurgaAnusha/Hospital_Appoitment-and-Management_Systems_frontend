@@ -1,0 +1,223 @@
+.manage-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.manage-container h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  color: #1B3C53;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #234C6A;
+  padding-bottom: 10px;
+}
+
+.search-row {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.search-row input,
+.search-row select {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 160px;
+  background-color: #ffffff;
+  color: #1B3C53;
+}
+
+.search-row input:focus,
+.search-row select:focus {
+  border-color: #456882;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(69, 104, 130, 0.2);
+}
+
+.search-row button {
+  background-color: #234C6A;
+  color: white;
+  font-weight: bold;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.search-row button:hover {
+  background-color: #1B3C53;
+}
+
+.calendar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.calendar-toggle {
+  margin: 10px 0;
+}
+
+.calendar-btn {
+  background: #234C6A;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.calendar-btn:hover {
+  background: #1B3C53;
+  transform: translateY(-1px);
+}
+
+.react-calendar {
+  max-width: 400px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* Make all dates light */
+.react-calendar__tile {
+  background: #f5f5f5 !important;
+  color: #999 !important;
+}
+
+/* Green for appointment dates only */
+.react-calendar__tile.appointment-date {
+  background: #4caf50 !important;
+  color: white !important;
+}
+
+.selected-date {
+  margin-top: 10px;
+  text-align: center;
+}
+
+.selected-date button {
+  background: #4caf50;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.center-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.center-table th {
+  background-color: #1B3C53;
+  color: #ffffff !important;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.center-table td {
+  padding: 12px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+  text-align: center;
+  color: #1B3C53 !important;
+}
+
+.center-table tr:nth-child(even) td {
+  background-color: #f9f9f9;
+}
+
+.center-table input[type="date"],
+.center-table input[type="time"],
+.center-table select {
+  padding: 6px 10px;
+  font-size: 14px;
+  border: 1px solid #b0bec5;
+  border-radius: 6px;
+  background-color: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+  color: #1B3C53;
+}
+
+.center-table input:focus,
+.center-table select:focus {
+  border-color: #456882;
+  outline: none;
+  box-shadow: 0 0 5px rgba(69, 104, 130, 0.4);
+}
+
+.center-table button {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin: 2px;
+}
+
+.center-table button:hover {
+  transform: scale(1.05);
+}
+
+.center-table button.update {
+  background-color: #234C6A;
+  color: white;
+}
+
+.center-table button.update:hover {
+  background-color: #1B3C53;
+}
+
+.center-table button.delete {
+  background-color: #456882;
+  color: white;
+}
+
+.center-table button.delete:hover {
+  background-color: #234C6A;
+}
+
+@media (max-width: 768px) {
+  .search-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-row input,
+  .search-row select,
+  .search-row button {
+    width: 100%;
+  }
+
+  .center-table th,
+  .center-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,101 @@
+/* Custom Toast Styles */
+.custom-toast {
+  border-radius: 12px !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12) !important;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+  font-weight: 500 !important;
+  min-height: 64px !important;
+}
+
+.custom-toast-body {
+  padding: 16px !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+
+/* Toast Container */
+.Toastify__toast-container {
+  z-index: 9999 !important;
+}
+
+/* Auto close timing */
+.Toastify__toast {
+  animation: slideInRight 0.3s ease-out !important;
+  min-height: 64px !important;
+}
+
+/* Success Toast - Green */
+.Toastify__toast--success {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+  color: white !important;
+  border-left: 4px solid #155724 !important;
+}
+
+.Toastify__toast--success .Toastify__toast-icon {
+  color: #d4edda !important;
+}
+
+/* Error Toast - Red */
+.Toastify__toast--error {
+  background: linear-gradient(135deg, #dc3545 0%, #e74c3c 100%) !important;
+  color: white !important;
+  border-left: 4px solid #721c24 !important;
+}
+
+.Toastify__toast--error .Toastify__toast-icon {
+  color: #f8d7da !important;
+}
+
+/* Warning Toast - Orange */
+.Toastify__toast--warning {
+  background: linear-gradient(135deg, #fd7e14 0%, #ff8c00 100%) !important;
+  color: white !important;
+  border-left: 4px solid #856404 !important;
+}
+
+.Toastify__toast--warning .Toastify__toast-icon {
+  color: #fff3cd !important;
+}
+
+/* Info Toast - Blue */
+.Toastify__toast--info {
+  background: linear-gradient(135deg, #17a2b8 0%, #007bff 100%) !important;
+  color: white !important;
+  border-left: 4px solid #0c5460 !important;
+}
+
+.Toastify__toast--info .Toastify__toast-icon {
+  color: #d1ecf1 !important;
+}
+
+/* Close button styling */
+.Toastify__close-button {
+  color: rgba(255, 255, 255, 0.8) !important;
+  opacity: 0.8 !important;
+}
+
+.Toastify__close-button:hover {
+  opacity: 1 !important;
+  color: white !important;
+}
+
+/* Progress bar styling */
+.Toastify__progress-bar {
+  background: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Animation enhancements */
+.Toastify__toast {
+  animation: slideInRight 0.3s ease-out !important;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
